@@ -66,3 +66,7 @@ createRoot(document.getElementById('root')!).render(
     </Provider>,
 );
 ```
+
+## License
+
+[MITNC-1.0](./LICENSE)

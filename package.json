@@ -2,7 +2,7 @@
   "name": "@amos/root",
   "private": true,
   "version": "0.3.0-beta.40",
-  "license": "MIT",
+  "license": "SEE LICENSE IN LICENSE",
   "workspaces": [
     "packages/*",
     "examples/*",
